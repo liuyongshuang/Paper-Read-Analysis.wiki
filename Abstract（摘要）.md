@@ -7,5 +7,5 @@
 * 3.**Privacy-Preserving Classiﬁcation on Deep Neural Network（深度神经网络上的隐私保护分类）**
    >  神经网络（NN）如今越来越多地用于机器学习，它们越来越深入地准确地建模或分类高级数据抽象。然而，它们的发展也带来了重要的数据隐私风险。这一观察结果促使微软研究人员提出了一个名为Cryptonets的框架。核心思想是将NN的简化与全同态加密（FHE）技术相结合，以获得操纵数据的保密性和处理的效率。虽然当非线性层的数量很小（例如2）时证明了效率和准确性，但不幸的是，Cryptonets对于更深层的NN变得无效，这使得隐私保护匹配问题在这些环境中保持开放。这项工作通过将Cryptonets解决方案的原始思想与Ioffe和Szegedy在ICML 2015中引入的批量标准化原理相结合，成功地解决了这个问题。我们通过具有6个非线性层的神经网络实验验证了我们方法的可靠性。当应用于MNIST数据库时，它会竞争最佳非安全转换的准确性，从而显着改进Cryptonets。
 
-* **4.Privacy preserving Back-propagation neural network learning over arbitrarily partitioned data**（隐私保护在任意分区数据上的反向传播神经网络学习）
+* **4.Privacy preserving Back-propagation neural network learning over arbitrarily partitioned data（隐私保护在任意分区数据上的反向传播神经网络学习）**
     > 几十年来，神经网络一直是一个活跃的研究领域。 然而，当神经网络的训练数据集在两方之间分配时，隐私困扰很多，这在当今很常见。 当训练数据集被垂直分区时，现有加密方法诸如安全多方计算协议可以为神经网络学习提供一种安全的方式。 在本文中，我们提出了一种隐私保护算法，用于任意划分两部分数据集时进行神经网络学习。 我们证明了我们的算法是非常安全的，并且没有泄漏任何关于其他方数据的知识（除了双方学到的最终权重）。 我们通过对实际数据的实验证明了我们的算法的效率。
