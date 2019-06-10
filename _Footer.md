@@ -1,1 +1,1 @@
-This is a Transactions's paper
+人生自古谁无死，留取丹心照汗青！
